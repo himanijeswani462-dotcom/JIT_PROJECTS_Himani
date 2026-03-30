@@ -1,0 +1,48 @@
+body{
+    background: #212328;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,1);
+
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px soliid #ccc;
+}
+
+button {
+    border-radius: 5px;
+    background: #2563ef;
+    margin-top: 20px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white
+}
+
+button:hover{
+    background: green;
+}
